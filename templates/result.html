@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Your Snack{% endblock %}
+
+{% block content %}
+<h1>Your Snack Recommendation 🍓</h1>
+
+<p>{{ message }}</p>
+
+<button onclick="window.location.href='/snack'">Find Another Snack</button>
+
+{% endblock %}

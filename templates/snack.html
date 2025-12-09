@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block title %}Snack Finder{% endblock %}
+
+{% block content %}
+<h1>Find Your Perfect Snack 🌸</h1>
+
+<form action="/result" method="POST">
+
+    <label>Time of Day:</label><br>
+    <select name="time" required>
+        <option value="morning">Morning 🌞</option>
+        <option value="afternoon">Afternoon ☀️</option>
+        <option value="evening">Evening 🌙</option>
+    </select>
+    <br><br>
+
+    <label>Hunger Level:</label><br>
+    <select name="hunger" required>
+        <option value="light">Light Snack</option>
+        <option value="moderate">Moderate Hunger</option>
+        <option value="hungry">Very Hungry</option>
+    </select>
+    <br><br>
+
+    <label>Mood (Optional):</label><br>
+    <select name="mood">
+        <option value="">-- optional --</option>
+        <option value="calm">Calm</option>
+        <option value="stressed">Stressed</option>
+        <option value="tired">Tired</option>
+        <option value="focused">Focused</option>
+        <option value="happy">Happy</option>
+        <option value="bored">Bored</option>
+    </select>
+    <br><br>
+
+    <button type="submit">Show My Snack</button>
+</form>
+
+{% endblock %}
